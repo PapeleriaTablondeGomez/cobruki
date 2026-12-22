@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "notas": "Cobruki ya muestra su logo y el slogan Punto de venta.",
+  "version": "1.0.4",
+  "notas": "Al desinstalar se borra toda la carpeta. En la caja vacía aparece el logo de Cobruki.",
   "descarga": "https://github.com/PapeleriaTablondeGomez/cobruki/raw/main/Instalar-Cobruki.exe",
   "pagina": "https://papeleriatablondegomez.github.io/cobruki/"
 }
