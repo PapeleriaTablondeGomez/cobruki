@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "notas": "Al desinstalar se borra toda la carpeta. En la caja vacía aparece el logo de Cobruki.",
+  "version": "1.0.5",
+  "notas": "Cobruki ya no guarda en caché la página vieja. El centro de la caja muestra el logo y el slogan queda en Punto de venta.",
   "descarga": "https://github.com/PapeleriaTablondeGomez/cobruki/raw/main/Instalar-Cobruki.exe",
   "pagina": "https://papeleriatablondegomez.github.io/cobruki/"
 }
