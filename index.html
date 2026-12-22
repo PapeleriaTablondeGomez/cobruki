@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Actualizaciones de Cobruki</title>
+  <style>
+    body { margin: 0; font-family: Segoe UI, sans-serif; background: #f4f0fa; color: #2e1054; }
+    main { max-width: 640px; margin: 48px auto; background: #fff; padding: 28px; border-radius: 16px; }
+    h1 { margin-top: 0; }
+    a.boton { display: inline-block; margin-top: 12px; background: #4a148c; color: #fff; text-decoration: none; padding: 12px 18px; border-radius: 10px; }
+    p { line-height: 1.45; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Actualizaciones de Cobruki</h1>
+    <p id="estado">Cargando la versión disponible…</p>
+    <p id="notas"></p>
+    <p><a class="boton" id="descarga" href="https://github.com/PapeleriaTablondeGomez/cobruki/releases/download/v1.0.0/Instalar-Cobruki.exe">Descargar Cobruki</a></p>
+    <p>Si Cobruki ya está instalado, abre este mismo instalador. Lo detecta como actualización y conserva las ventas.</p>
+  </main>
+  <script>
+    fetch('version.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (info) {
+      document.getElementById('estado').textContent = 'Versión disponible: ' + (info.version || '');
+      document.getElementById('notas').textContent = info.notas || '';
+      if (info.descarga) document.getElementById('descarga').href = info.descarga;
+    }).catch(function () {
+      document.getElementById('estado').textContent = 'No pude leer la versión. Usa el botón para descargar el instalador.';
+    });
+  </script>
+</body>
+</html>
